@@ -27,7 +27,17 @@ on the side while you work in tmux.
 
 ## Install
 
-### Download binary
+### One-liner (macOS / Linux)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/kangthink/claude-logs/main/install.sh | bash
+```
+
+Detects your OS and architecture, downloads the matching binary from the
+latest release, and installs it to `/usr/local/bin/claude-logs` (prompting
+for `sudo` if needed) or `~/.local/bin/claude-logs` as a fallback.
+
+### Download binary manually
 
 From [GitHub Releases](https://github.com/kangthink/claude-logs/releases):
 

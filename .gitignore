@@ -1,0 +1,4 @@
+/claude-logs
+/claude-logs-*
+/dist/
+.DS_Store
